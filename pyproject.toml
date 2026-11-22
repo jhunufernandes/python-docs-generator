@@ -12,7 +12,7 @@ authors = [
 ]
 description = "An automated documentation generator for Python projects that creates comprehensive MkDocs sites from pyproject.toml metadata and module docstrings with customizable Jinja2 templates."
 readme = "README.md"
-requires-python = ">= 3.11"
+requires-python = ">= 3.14"
 dependencies = [
   "mkdocs >= 1.6.1",
   "tomli >= 2.4.0",
