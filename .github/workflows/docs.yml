@@ -7,10 +7,12 @@ jobs:
   call-deps:
     uses: jhunufernandes/python-github-actions/.github/workflows/deps.yml@main
     with:
-      pip_args: stage
+      extras: stage
   deploy-docs:
     needs:
       - call-deps
+    permissions:
+      contents: write
     uses: jhunufernandes/python-github-actions/.github/workflows/docs.yml@main
     with:
-      pip_args: stage
+      extras: stage
